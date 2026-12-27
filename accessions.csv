@@ -1,0 +1,33 @@
+file,group,type_flag,organism,strain,ncbi_strain_name,accession,accession_type,records,chromosomes,organelle_records,unplaced_records,bases_bp,N_bases,gc_percent,tgt_tgc_occurrences,separation_distances
+Ecoli_IH5.fasta,bacteria,1,Escherichia coli,IH5,IH5,NZ_CP168269.1,nucleotide (chromosome),1,1,0,0,4869503,0,50.64,161434,161433
+Ecoli_K12.fasta,bacteria,1,Escherichia coli,K12,K-12,NZ_CP132594.1,nucleotide (chromosome),1,1,0,0,4648169,0,50.78,153880,153879
+Ecoli_C31.fasta,bacteria,1,Escherichia coli,C31,C31,NZ_CP102061.1,nucleotide (chromosome),1,1,0,0,5138173,0,50.83,171226,171225
+Ecoli_MB51.fasta,bacteria,1,Escherichia coli,MB51,MB51,NZ_CP073946.1,nucleotide (chromosome),1,1,0,0,4795272,0,50.73,160147,160146
+Bacillus_PS832.fasta,bacteria,1,Bacillus subtilis,PS832,PS832,CP010053.1,nucleotide (chromosome),1,1,0,0,4215367,0,43.52,137501,137500
+Bacillus_O4.fasta,bacteria,1,Bacillus subtilis,O4,O4,NZ_CP112873.1,nucleotide (chromosome),1,1,0,0,4217848,0,43.51,137507,137506
+Bacillus_UD1022.fasta,bacteria,1,Bacillus subtilis,UD1022,UD1022,CP011534.1,nucleotide (chromosome),1,1,0,0,4025326,40,43.89,131482,131481
+Bacillus_SZMC.fasta,bacteria,1,Bacillus subtilis,SZMC 6179J,SZMC 6179J,CP015004.1,nucleotide (chromosome),1,1,0,0,4195195,0,43.55,136813,136812
+Staphylococcus_MRSA252.fasta,bacteria,1,Staphylococcus aureus,MRSA252,MRSA252,BX571856.1,nucleotide (chromosome),1,1,0,0,2902619,0,32.81,94040,94039
+Staphylococcus_JP080.fasta,bacteria,1,Staphylococcus aureus,JP080,JP080,AP017922.1,nucleotide (chromosome),1,1,0,0,2729352,0,32.96,88794,88793
+Staphylococcus_EDCC5464.fasta,bacteria,1,Staphylococcus aureus,EDCC5464,EDCC5464,NZ_CP022291.1,nucleotide (chromosome),1,1,0,0,2762859,0,32.84,89092,89091
+Staphylococcus_JKD.fasta,bacteria,1,Staphylococcus aureus,JKD6004-DR,JKD6004-DR,NZ_CP040625.1,nucleotide (chromosome),1,1,0,0,2938218,2,32.87,94831,94830
+Enterococcus_EGM183.fasta,bacteria,1,Enterococcus faecalis,EGM183,EGM183,NZ_CP050491.1,nucleotide (chromosome),1,1,0,0,2693441,0,37.78,81200,81199
+Enterococcus_L15.fasta,bacteria,1,Enterococcus faecalis,L15,L15,NZ_CP042213.2,nucleotide (chromosome),1,1,0,0,2846135,0,37.56,86013,86012
+Enterococcus_L9.fasta,bacteria,1,Enterococcus faecalis,L9,L9,NZ_CP018004.2,nucleotide (chromosome),1,1,0,0,2693037,0,37.73,81179,81178
+Enterococcus_N775.fasta,bacteria,1,Enterococcus faecalis,N775,N775_PC7,NZ_CP102120.1,nucleotide (chromosome),1,1,0,0,2866956,0,37.59,86271,86270
+Protist1_1.fasta,protist,2,Plasmodium falciparum,3D7,3D7,GCA_000002765.3,assembly,16,14,2,0,23332839,0,19.34,521884,521883
+Protist1_2.fasta,protist,2,Plasmodium falciparum,KH1,KH1,GCA_900632025.1,assembly,22,14,2,6,23266321,0,19.3,518353,518352
+Protist1_3.fasta,protist,2,Plasmodium falciparum,KH2,KH2,GCA_900632015.1,assembly,21,14,2,5,23124560,100,19.29,513207,513205
+Protist1_4.fasta,protist,2,Plasmodium falciparum,GB4,GB4,GCA_900632035.1,assembly,26,14,2,10,23489458,500,19.36,524702,524700
+Protist2_1.fasta,protist,2,Plasmodium chabaudi chabaudi,AJ,AJ,GCA_900095555.1,assembly,474,14,0,460,18834874,65700,23.63,516405,516403
+Protist2_2.fasta,protist,2,Plasmodium chabaudi chabaudi,CB,CB,GCA_900095605.1,assembly,444,14,0,430,18919436,86400,23.62,518795,518792
+Protist2_3.fasta,protist,2,Plasmodium chabaudi adami,DK,DK,GCA_900095565.1,assembly,661,14,0,647,19350400,35400,23.57,530527,530526
+Protist2_4.fasta,protist,2,Plasmodium chabaudi adami,DS,DS,GCA_900095625.1,assembly,604,14,0,590,19582753,84600,23.54,535651,535648
+Protist4_1.fasta,protist,2,Plasmodium berghei,ANKA,ANKA,GCA_900002375.2,assembly,21,14,2,5,18780606,0,22.04,493171,493170
+Protist4_2.fasta,protist,2,Plasmodium berghei,K173,K173,GCA_900044335.1,assembly,478,14,0,464,18811223,17010,22.12,493377,493376
+Protist4_3.fasta,protist,2,Plasmodium berghei,SP11 RLL,SP11 RLL,GCA_900095585.1,assembly,269,14,2,253,18304996,25500,22.04,481186,481184
+Protist4_4.fasta,protist,2,Plasmodium berghei,NK65,NK65 ny,GCA_900095545.1,assembly,304,14,2,288,18424156,31200,22.03,484460,484458
+Protist3_1.fasta,protist,2,Toxoplasma gondii,ME49,ME49,GCA_000006565.2,assembly,2266,14,3,2249,65669694,205473,52.29,2482044,2482043
+Protist3_2.fasta,protist,2,Toxoplasma gondii,CTG,CTG,GCA_016808245.1,assembly,27,13,2,12,64721663,0,52.34,2456585,2456584
+Protist3_3.fasta,protist,2,Toxoplasma gondii,RH88,RH88,GCA_019455545.1,assembly,19,13,1,5,64886135,200,52.47,2468306,2468305
+Protist3_4.fasta,protist,2,Toxoplasma gondii,KU80,delta Ku80 (RH),GCA_033216535.1,assembly,46,13,0,33,65321334,46789,52.4,2483274,2483272
