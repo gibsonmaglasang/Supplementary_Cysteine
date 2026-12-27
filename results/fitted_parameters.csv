@@ -1,0 +1,33 @@
+table,group,organism,strain,file,a_nt2,b_per_occurrence,c_nt2,fit_range_delta_s
+Table 1,bacteria,Escherichia coli,IH5,Ecoli_IH5.fasta,1820,0.0165,30,1-4999
+Table 1,bacteria,Escherichia coli,K12,Ecoli_K12.fasta,1816,0.0166,25,1-4999
+Table 1,bacteria,Escherichia coli,C31,Ecoli_C31.fasta,1811,0.018,34,1-4999
+Table 1,bacteria,Escherichia coli,MB51,Ecoli_MB51.fasta,1791,0.0166,21,1-4999
+Table 1,bacteria,Bacillus subtilis,PS832,Bacillus_PS832.fasta,1927,0.0333,49,1-4999
+Table 1,bacteria,Bacillus subtilis,O4,Bacillus_O4.fasta,1932,0.0340,50,1-4999
+Table 1,bacteria,Bacillus subtilis,UD1022,Bacillus_UD1022.fasta,1927,0.0454,51,1-4999
+Table 1,bacteria,Bacillus subtilis,SZMC 6179J,Bacillus_SZMC.fasta,1928,0.0333,49,1-4999
+Table 1,bacteria,Staphylococcus aureus,MRSA252,Staphylococcus_MRSA252.fasta,2103,0.0016,43,1-4999
+Table 1,bacteria,Staphylococcus aureus,JP080,Staphylococcus_JP080.fasta,2081,0.0016,39,1-4999
+Table 1,bacteria,Staphylococcus aureus,EDCC5464,Staphylococcus_EDCC5464.fasta,2127,0.0016,49,1-4999
+Table 1,bacteria,Staphylococcus aureus,JKD6004-DR,Staphylococcus_JKD.fasta,2134,0.0054,60,1-4999
+Table 1,bacteria,Enterococcus faecalis,EGM183,Enterococcus_EGM183.fasta,2306,0.0282,64,1-4999
+Table 1,bacteria,Enterococcus faecalis,L15,Enterococcus_L15.fasta,2301,0.0200,69,1-4999
+Table 1,bacteria,Enterococcus faecalis,L9,Enterococcus_L9.fasta,2299,0.0346,69,1-4999
+Table 1,bacteria,Enterococcus faecalis,N775,Enterococcus_N775.fasta,2322,0.0200,61,1-4999
+Table 2,protist,Plasmodium falciparum,3D7,Protist1_1.fasta,6187,0.0537,441,1-4999
+Table 2,protist,Plasmodium falciparum,KH1,Protist1_2.fasta,6077,0.0486,396,1-4999
+Table 2,protist,Plasmodium falciparum,KH2,Protist1_3.fasta,6270,0.0507,428,1-4999
+Table 2,protist,Plasmodium falciparum,GB4,Protist1_4.fasta,6302,0.0655,444,1-4999
+Table 2,protist,Plasmodium chabaudi chabaudi,AJ,Protist2_1.fasta,3416,0.0371,150,1-4999
+Table 2,protist,Plasmodium chabaudi chabaudi,CB,Protist2_2.fasta,3448,0.0362,155,1-4999
+Table 2,protist,Plasmodium chabaudi adami,DK,Protist2_3.fasta,3361,0.0398,159,1-4999
+Table 2,protist,Plasmodium chabaudi adami,DS,Protist2_4.fasta,3451,0.0415,158,1-4999
+Table 2,protist,Plasmodium berghei,ANKA,Protist4_1.fasta,3599,0.0473,164,1-4999
+Table 2,protist,Plasmodium berghei,K173,Protist4_2.fasta,3870,0.0490,171,1-4999
+Table 2,protist,Plasmodium berghei,SP11 RLL,Protist4_3.fasta,3585,0.0498,165,1-4999
+Table 2,protist,Plasmodium berghei,NK65,Protist4_4.fasta,3587,0.0475,160,1-4999
+Table 2,protist,Toxoplasma gondii,ME49,Protist3_1.fasta,2388,0.0128,48,1-4999
+Table 2,protist,Toxoplasma gondii,CTG,Protist3_2.fasta,1931,0.0096,43,1-4999
+Table 2,protist,Toxoplasma gondii,RH88,Protist3_3.fasta,1832,0.0056,36,1-4999
+Table 2,protist,Toxoplasma gondii,KU80,Protist3_4.fasta,2360,0.0030,33,1-4999
